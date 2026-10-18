@@ -1,0 +1,9 @@
+{
+  "name": "objectboxpc-theme",
+  "private": true,
+  "type": "module",
+  "version": "0.0.0",
+  "dependencies": {
+    "purecss": "^3.1.0"
+  }
+}
