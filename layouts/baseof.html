@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="{{ .Language.Locale }}">
+	<head>
+		<meta charset="UTF-8"/>
+		<meta name="viewport" content="width=device-width, initial-scale=1"/>
+		<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/purecss@3.1.0/build/pure-min.css" integrity="sha384-kj0X2NG2KHBie8Tq8fH1kxnyWM9XsXQpq7XdwbKmFKjwwaXGKBlB2Klu3VOltSFx" crossorigin="anonymous"/>
+		<link rel="stylesheet" href="{{ (resources.Get "objectboxpc-styles.css" | minify).RelPermalink }}"/>
+		<title>{{- block "title" . -}}{{- end -}}</title>
+	</head>
+	<body>
+		<header>
+			{{- partial "header.html" . -}}
+		</header>
+		<main>
+			{{- block "main" . -}}
+			{{- end -}}
+		</main>
+	</body>
+</html>

@@ -1,0 +1,12 @@
+<nav class="nav-bar">
+	<div class="pure-menu-horizontal">
+		<a href="{{ relURL "/" }}" class="nav-bar-brand pure-menu-heading">{{ .Site.Title }}</a>
+		<ul class="pure-menu-list">
+			{{- range .Site.Menus.main -}}
+				<li class="pure-menu-item{{ if or ($.IsMenuCurrent .Menu .) ($.IsDescendant .Page) }} pure-menu-selected{{ end }}">
+					<a href="{{ .URL }}" class="pure-menu-link"{{ if $.IsMenuCurrent .Menu . }} aria-current="page"{{ else if $.IsDescendant .Page }} aria-current="true"{{ end }}>{{ .Name }}</a>
+				</li>
+			{{- end -}}
+		</ul>
+	</div>
+</nav>
