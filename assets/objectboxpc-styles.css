@@ -1,3 +1,6 @@
+body {
+	font-family: Figtree, sans-serif;
+}
 .nav-bar {
 	position: fixed;
 	left: 0;
@@ -19,9 +22,11 @@
 	font-weight: bold;
 }
 main {
-	margin: 6em auto 0;
+	margin: 5em auto 0;
 	max-width: 48em;
 	padding: 0 8px;
+	font-size: 1.2em;
+	line-height: 1.4;
 }
 a {
 	text-decoration: none;
