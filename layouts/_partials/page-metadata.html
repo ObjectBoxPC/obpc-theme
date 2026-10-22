@@ -1,0 +1,23 @@
+<div class="page-metadata">
+	{{- with .Date -}}
+		<div class="page-metadata-item">{{- .Format $.Site.Params.date_format -}}{{ if ne . $.Lastmod }} (last updated {{ $.Lastmod.Format $.Site.Params.date_format }}){{ end }}</div>
+	{{- end -}}
+	{{- $categoriesTaxonomy := printf "%s/categories" .Section -}}
+	{{- with .GetTerms $categoriesTaxonomy -}}
+	<div class="page-metadata-item">
+		<span class="fa-solid fa-fw fa-folder" aria-hidden="true"></span><span class="sr-only">Categories:</span>
+		{{- range . }}
+			<a class="page-metadata-term" href="{{ .RelPermalink }}">{{ .Title }}</a>
+		{{- end -}}
+	</div>
+	{{- end -}}
+	{{- $tagsTaxonomy := printf "%s/tags" .Section -}}
+	{{- with .GetTerms $tagsTaxonomy -}}
+	<div class="page-metadata-item">
+		<span class="fa-solid fa-fw fa-tag" aria-hidden="true"></span><span class="sr-only">Categories:</span>
+		{{- range . }}
+			<a class="page-metadata-term" href="{{ .RelPermalink }}">{{ .Title }}</a>
+		{{- end -}}
+	</div>
+	{{- end -}}
+</div>

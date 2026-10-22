@@ -3,5 +3,6 @@
 {{- end -}}
 {{- define "main" -}}
 	<h1>{{ .Title }}</h1>
+	{{- partial "page-metadata.html" . -}}
 	{{- .Content -}}
 {{- end -}}
