@@ -1,0 +1,3 @@
+{{- $cssBuildOpts := dict "minify" true -}}
+<link rel="stylesheet" href="{{ (resources.Get "styles.css" | css.Build $cssBuildOpts).RelPermalink }}"/>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&amp;display=swap"/>
