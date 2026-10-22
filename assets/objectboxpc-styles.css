@@ -1,26 +1,31 @@
 body {
 	font-family: Figtree, sans-serif;
 }
+
 .nav-bar {
 	position: fixed;
 	left: 0;
 	top: 0;
 	width: 100%;
 	padding: 0.5em;
-	background-color: #eee;
+	background-color: #000000;
+}
+.nav-bar a {
+	color: #ffffff;
 }
 .nav-bar-brand {
 	text-transform: none;
 	font-weight: bold;
 	font-size: 1.5em;
 }
-.pure-menu-link {
-	color: #000;
+.pure-menu-link:hover, .pure-menu-link:focus {
+	background-color: #444444;
 }
 .pure-menu-selected > .pure-menu-link {
-	color: #00f;
+	color: #4488ff;
 	font-weight: bold;
 }
+
 main {
 	margin: 5em auto 0;
 	max-width: 48em;
@@ -30,6 +35,7 @@ main {
 }
 a {
 	text-decoration: none;
+	color: #2266ff;
 }
 a:hover, a:focus {
 	text-decoration: underline;
