@@ -43,3 +43,7 @@ a:hover, a:focus {
 .nav-bar a {
 	text-decoration: none;
 }
+
+.page-item-heading a {
+	color: #000000;
+}

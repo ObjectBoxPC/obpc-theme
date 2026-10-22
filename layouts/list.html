@@ -4,4 +4,7 @@
 {{- define "main" -}}
 	<h1>{{ .Title }}</h1>
 	{{- .Content -}}
+	{{- range .Pages }}
+		{{- partial "page-item.html" . -}}
+	{{- end -}}
 {{- end -}}
