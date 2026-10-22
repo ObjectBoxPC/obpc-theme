@@ -43,6 +43,13 @@ a:hover, a:focus {
 .nav-bar a {
 	text-decoration: none;
 }
+code {
+	overflow-wrap: anywhere;
+	background: #fafafa;
+}
+pre {
+	overflow: auto;
+}
 
 .page-item-heading a {
 	color: #000000;
