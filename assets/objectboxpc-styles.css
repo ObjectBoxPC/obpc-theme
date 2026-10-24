@@ -72,3 +72,24 @@ pre {
 	margin: 0.1em;
 	background-color: #eeeeee;
 }
+
+@media print {
+	.nav-bar {
+		position: static;
+		padding: 0;
+	}
+	.nav-bar-brand {
+		padding: 0;
+	}
+	.pure-menu-link {
+		display: none;
+	}
+	main {
+		margin: 0;
+		padding: 0;
+		max-width: 100%;
+	}
+	.page-metadata-extra {
+		display: none;
+	}
+}
