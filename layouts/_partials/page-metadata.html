@@ -2,7 +2,11 @@
 	{{- with .Date -}}
 		<div class="page-metadata-item">{{- .Format $.Site.Params.date_format -}}{{ if ne . $.Lastmod }} (last updated {{ $.Lastmod.Format $.Site.Params.date_format }}){{ end }}</div>
 	{{- end -}}
-	{{- $categoriesTaxonomy := printf "%s/categories" .Section -}}
+	{{- $taxonomyPrefix := "" -}}
+	{{- with .Section -}}
+		{{- $taxonomyPrefix = printf "%s/" . -}}
+	{{- end -}}
+	{{- $categoriesTaxonomy := print $taxonomyPrefix "categories" -}}
 	{{- with .GetTerms $categoriesTaxonomy -}}
 	<div class="page-metadata-item">
 		<span class="fa-solid fa-fw fa-folder" aria-hidden="true"></span><span class="sr-only">Categories:</span>
@@ -11,7 +15,7 @@
 		{{- end -}}
 	</div>
 	{{- end -}}
-	{{- $tagsTaxonomy := printf "%s/tags" .Section -}}
+	{{- $tagsTaxonomy := print $taxonomyPrefix "tags" -}}
 	{{- with .GetTerms $tagsTaxonomy -}}
 	<div class="page-metadata-item">
 		<span class="fa-solid fa-fw fa-tag" aria-hidden="true"></span><span class="sr-only">Categories:</span>
