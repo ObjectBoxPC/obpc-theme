@@ -73,6 +73,21 @@ pre {
 	background-color: #eeeeee;
 }
 
+.pagination ul {
+	padding: 0;
+}
+.pagination li {
+	display: inline-block;
+	list-style-type: none;
+	width: 50%;
+}
+.pagination-previous {
+	text-align: left;
+}
+.pagination-next {
+	text-align: right;
+}
+
 @media print {
 	.nav-bar {
 		position: static;
@@ -91,5 +106,14 @@ pre {
 	}
 	.page-metadata-extra {
 		display: none;
+	}
+}
+
+@media (max-width: 48em) {
+	.pagination li {
+		display: block;
+		width: 100%;
+		margin: 0.5em 0;
+		text-align: center;
 	}
 }
