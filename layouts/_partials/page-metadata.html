@@ -18,7 +18,7 @@
 	{{- $tagsTaxonomy := print $taxonomyPrefix "tags" -}}
 	{{- with .GetTerms $tagsTaxonomy -}}
 	<div class="page-metadata-item page-metadata-extra">
-		<span class="fa-solid fa-fw fa-tag" aria-hidden="true"></span><span class="sr-only">Categories:</span>
+		<span class="fa-solid fa-fw fa-tag" aria-hidden="true"></span><span class="sr-only">Tags:</span>
 		{{- range . }}
 			<a class="page-metadata-term" href="{{ .RelPermalink }}">{{ .Title }}</a>
 		{{- end -}}
