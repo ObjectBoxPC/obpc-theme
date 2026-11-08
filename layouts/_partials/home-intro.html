@@ -1,0 +1,11 @@
+<div class="home-intro">
+	<img src="{{ (resources.Get "logo.png").RelPermalink }}" alt="">
+	<h1>{{ .Site.Title }}</h1>
+	{{ range .Params.links }}
+		<a href="{{ .url }}" class="pure-button">
+			<span class="{{ .icon }} fa-fw" aria-hidden="true"></span>
+			<span class="sr-only">{{ .name }}</span>
+		</a>
+	{{ end }}
+	{{- .RenderString (dict "display" "block") .Params.intro -}}
+</div>

@@ -51,6 +51,16 @@ pre {
 	overflow: auto;
 }
 
+.home-intro {
+	text-align: center;
+}
+.home-intro img {
+	height: 10em;
+}
+.home-intro h1 {
+	margin-top: 0;
+}
+
 .page-item-heading a {
 	color: #000000;
 }

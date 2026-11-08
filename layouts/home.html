@@ -2,6 +2,6 @@
 	{{ .Site.Title }}
 {{- end -}}
 {{- define "main" -}}
-	<h1>{{ .Site.Title }}</h1>
+	{{- partial "home-intro.html" . -}}
 	{{- .Content -}}
 {{- end -}}
