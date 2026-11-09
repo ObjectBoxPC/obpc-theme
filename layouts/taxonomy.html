@@ -1,0 +1,12 @@
+{{- define "title" -}}
+	{{ .Title }} | {{ .Site.Title }}
+{{- end -}}
+{{- define "main" -}}
+	<h1>{{ .Title }}</h1>
+	{{- .Content -}}
+	{{- $paginator := .Paginate .Pages.ByWeight.ByLinkTitle -}}
+	{{- range $paginator.Pages -}}
+		{{- partial "simple-page-item.html" . -}}
+	{{- end -}}
+	{{- partial "pagination.html" $paginator -}}
+{{- end -}}

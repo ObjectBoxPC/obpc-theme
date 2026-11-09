@@ -1,9 +1,9 @@
 <nav class="pagination">
 	<ul>
-	{{- with .Paginator.Prev -}}
+	{{- with .Prev -}}
 		<li class="pagination-previous"><a href="{{ .URL }}"><span class="fa-solid fa-fw fa-angle-left" aria-hidden="true"></span>Previous Page</a></li>
 	{{- end -}}
-	{{- with .Paginator.Next -}}
+	{{- with .Next -}}
 		<li class="pagination-next"><a href="{{ .URL }}">Next Page<span class="fa-solid fa-fw fa-angle-right" aria-hidden="true"></span></a></li>
 	{{- end -}}
 	</ul>

@@ -7,5 +7,5 @@
 	{{- range .Paginator.Pages -}}
 		{{- partial "page-item.html" . -}}
 	{{- end -}}
-	{{- partial "pagination.html" . -}}
+	{{- partial "pagination.html" .Paginator -}}
 {{- end -}}
