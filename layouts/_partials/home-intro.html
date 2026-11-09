@@ -1,5 +1,7 @@
 <div class="home-intro">
-	<img src="{{ (resources.Get "logo.png").RelPermalink }}" alt="">
+	{{- with resources.Get "logo.png" -}}
+		<img src="{{ .RelPermalink }}" alt="">
+	{{- end -}}
 	<h1>{{ .Site.Title }}</h1>
 	{{ range .Params.links }}
 		<a href="{{ .url }}" class="pure-button">
