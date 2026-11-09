@@ -1,0 +1,2 @@
+{{- $cssBuildOpts := dict "minify" true -}}
+<link rel="stylesheet" href="{{ (resources.Get "styles.css" | css.Build $cssBuildOpts).RelPermalink }}"/>
