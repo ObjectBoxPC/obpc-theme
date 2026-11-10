@@ -1,6 +1,7 @@
 <div class="page-metadata">
+	{{- $dateFormat := $.Site.Params.dateFormat | default ":date_long" -}}
 	{{- with .Date -}}
-		<div class="page-metadata-item">{{- .Format $.Site.Params.date_format -}}{{ if ne . $.Lastmod }} (last updated {{ $.Lastmod.Format $.Site.Params.date_format }}){{ end }}</div>
+		<div class="page-metadata-item">{{- dateFormat $dateFormat . -}}{{ if ne . $.Lastmod }} (last updated {{ dateFormat $dateFormat $.Lastmod }}){{ end }}</div>
 	{{- end -}}
 	{{- $taxonomyPrefix := "" -}}
 	{{- if ne .Type "page" -}}
