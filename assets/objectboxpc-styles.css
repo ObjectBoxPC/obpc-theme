@@ -50,6 +50,13 @@ code {
 pre {
 	overflow: auto;
 }
+figure {
+	margin: 2em 0;
+}
+figure img {
+	display: block;
+	width: 100%;
+}
 
 .home-intro {
 	text-align: center;
