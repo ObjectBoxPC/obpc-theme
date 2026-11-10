@@ -96,6 +96,10 @@ pre {
 }
 .pagination-next {
 	text-align: right;
+	margin-left: 50%;
+}
+.pagination-previous + .pagination-next {
+	margin-left: 0;
 }
 
 @media print {
