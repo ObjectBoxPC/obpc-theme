@@ -1,8 +1,8 @@
-@import "vendor/purecss/build/base.css";
-@import "vendor/purecss/build/menus-core.css";
-@import "vendor/purecss/build/menus-horizontal.css";
-@import "vendor/purecss/build/menus-skin.css";
-@import "vendor/purecss/build/buttons.css";
-@import "vendor/purecss/build/tables.css";
+@import "purecss/build/base.css";
+@import "purecss/build/menus-core.css";
+@import "purecss/build/menus-horizontal.css";
+@import "purecss/build/menus-skin.css";
+@import "purecss/build/buttons.css";
+@import "purecss/build/tables.css";
 @import "objectboxpc-styles.css";
 @import "custom-styles.css";
