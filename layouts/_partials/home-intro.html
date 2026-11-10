@@ -1,5 +1,5 @@
 <div class="home-intro">
-	{{- with resources.Get "logo.png" -}}
+	{{- with resources.GetMatch "logo.*" -}}
 		<img src="{{ .RelPermalink }}" alt="">
 	{{- end -}}
 	<h1>{{ .Site.Title }}</h1>
