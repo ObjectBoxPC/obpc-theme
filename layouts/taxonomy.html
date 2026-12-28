@@ -4,7 +4,7 @@
 {{- define "main" -}}
 	<h1>{{ .Title }}</h1>
 	{{- .Content -}}
-	{{- $paginator := .Paginate .Pages.ByWeight.ByLinkTitle -}}
+	{{- $paginator := .Paginate .Pages.ByWeight -}}
 	{{- range $paginator.Pages -}}
 		{{- partial "simple-page-item.html" . -}}
 	{{- end -}}
