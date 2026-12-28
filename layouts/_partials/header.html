@@ -1,6 +1,8 @@
 <nav class="nav-bar">
 	<div class="pure-menu-horizontal">
-		<a href="{{ relURL "/" }}" class="nav-bar-brand pure-menu-heading">{{ .Site.Title }}</a>
+		<a href="{{ relURL "/" }}" class="pure-menu-heading">
+			<span class="nav-bar-brand">{{ .Site.Title }}</span>
+		</a>
 		<ul class="pure-menu-list">
 			{{- range .Site.Menus.main -}}
 				<li class="pure-menu-item{{ if or ($.IsMenuCurrent .Menu .) ($.IsDescendant .Page) }} pure-menu-selected{{ end }}">
