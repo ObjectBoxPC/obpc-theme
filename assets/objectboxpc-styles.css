@@ -3,10 +3,6 @@ body {
 }
 
 .nav-bar {
-	position: fixed;
-	left: 0;
-	top: 0;
-	width: 100%;
 	padding: 0.5em;
 	background-color: #000000;
 }
@@ -25,9 +21,21 @@ body {
 	color: #4488ff;
 	font-weight: bold;
 }
+.desktop-nav-spacer {
+	height: 4em;
+}
+.desktop-nav .nav-bar {
+	position: fixed;
+	left: 0;
+	top: 0;
+	width: 100%;
+}
+.mobile-nav {
+	display: none;
+}
 
 main {
-	margin: 4em auto 0;
+	margin: 0 auto;
 	max-width: 48em;
 	padding: 0 8px;
 	font-size: 1.2em;
@@ -159,5 +167,11 @@ blockquote {
 		width: 100%;
 		margin: 0.5em 0;
 		text-align: center;
+	}
+	.desktop-nav {
+		display: none;
+	}
+	.mobile-nav {
+		display: block;
 	}
 }
