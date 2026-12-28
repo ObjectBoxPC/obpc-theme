@@ -68,8 +68,16 @@ figure img {
 	margin-top: 0;
 }
 
+.page-item-heading {
+	clear: both;
+}
 .page-item-heading a {
 	color: #000000;
+}
+.page-item-image {
+	float: right;
+	width: 8em;
+	margin: 1em;
 }
 .page-metadata {
 	font-size: 0.8em;
@@ -88,6 +96,10 @@ figure img {
 	padding: 0.2em;
 	margin: 0.1em;
 	background-color: #eeeeee;
+}
+
+.main-image {
+	margin: 2em 0;
 }
 
 .pagination ul {
@@ -131,6 +143,12 @@ figure img {
 }
 
 @media (max-width: 48em) {
+	.page-item-image {
+		float: none;
+		width: 12em;
+		max-width: 100%;
+		margin: 1em auto;
+	}
 	.pagination li {
 		display: block;
 		width: 100%;
