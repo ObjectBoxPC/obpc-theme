@@ -1,0 +1,6 @@
+{{- with .Params.image -}}
+	{{- $image := $.Resources.Get .filename -}}
+	<div class="featured-image">
+		<img src="{{ $image.RelPermalink }}" alt="{{ .alt_text | default "" }}" class="pure-img"/>
+	</div>
+{{- end -}}

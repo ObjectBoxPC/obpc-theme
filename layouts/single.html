@@ -4,11 +4,6 @@
 {{- define "main" -}}
 	<h1>{{ .Title }}</h1>
 	{{- partial "main/page-metadata.html" . -}}
-	{{- with .Params.image -}}
-		{{- $image := $.Resources.Get .filename -}}
-		<div class="main-image">
-			<img src="{{ $image.RelPermalink }}" alt="{{ .alt_text | default "" }}" class="pure-img"/>
-		</div>
-	{{- end -}}
+	{{- partial "main/featured-image.html" . -}}
 	{{- .Content -}}
 {{- end -}}
