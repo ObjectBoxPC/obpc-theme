@@ -5,7 +5,7 @@ This is the [Hugo](https://gohugo.io/) theme for [my personal website](https://o
 ## Requirements
 
 * Hugo v0.158.0 or later
-* NPM
+* NPM (workaround available for environments without Node)
 
 ## Installation
 
@@ -13,6 +13,13 @@ This is the [Hugo](https://gohugo.io/) theme for [my personal website](https://o
 2. Add the theme to your project as usual (set the `theme` configuration option or add a module import)
 3. Run `hugo mod npm pack`
 4. Run `npm install`
+
+### No-NPM Workaround
+
+This theme uses NPM to install Pure.css. If you don't have NPM and are willing to update Pure.css manually, you can use this alternative procedure (this replaces steps 3 and 4 of the installation):
+
+1. [Download Pure.css](https://github.com/pure-css/pure/releases/tag/v3.1.0)
+2. Unpack the contents of `pure/[version]` in the archive to `assets/purecss/build` in your Hugo project (make sure the CSS files are directly under `build`)
 
 ## Customization
 
