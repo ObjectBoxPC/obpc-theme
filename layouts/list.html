@@ -5,7 +5,7 @@
 	<h1>{{ .Title }}</h1>
 	{{- .Content -}}
 	{{- range .Paginator.Pages -}}
-		{{- partial "page-item.html" . -}}
+		{{- partial "list/page-item.html" . -}}
 	{{- end -}}
-	{{- partial "pagination.html" .Paginator -}}
+	{{- partial "list/pagination.html" .Paginator -}}
 {{- end -}}

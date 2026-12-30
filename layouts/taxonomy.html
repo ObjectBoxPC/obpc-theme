@@ -6,7 +6,7 @@
 	{{- .Content -}}
 	{{- $paginator := .Paginate .Pages.ByWeight -}}
 	{{- range $paginator.Pages -}}
-		{{- partial "simple-page-item.html" . -}}
+		{{- partial "list/simple-page-item.html" . -}}
 	{{- end -}}
-	{{- partial "pagination.html" $paginator -}}
+	{{- partial "list/pagination.html" $paginator -}}
 {{- end -}}

@@ -3,7 +3,7 @@
 {{- end -}}
 {{- define "main" -}}
 	<h1>{{ .Title }}</h1>
-	{{- partial "page-metadata.html" . -}}
+	{{- partial "main/page-metadata.html" . -}}
 	{{- with .Params.image -}}
 		{{- $image := $.Resources.Get .filename -}}
 		<div class="main-image">
