@@ -18,10 +18,11 @@ body {
 .nav-bar a:hover, .nav-bar a:focus {
 	text-decoration: none;
 }
-.nav-bar-brand {
+.pure-menu-heading {
 	text-transform: none;
 	font-weight: bold;
 	font-size: 1.5em;
+	padding: 0.425em 0.667em;
 }
 .pure-menu-link:hover, .pure-menu-link:focus {
 	background-color: #444444;

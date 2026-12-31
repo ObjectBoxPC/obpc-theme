@@ -1,9 +1,7 @@
 <div class="desktop-nav">
 	<nav class="nav-bar">
 		<div class="pure-menu-horizontal">
-			<a href="{{ relURL "/" }}" class="pure-menu-heading">
-				<span class="nav-bar-brand">{{ .Site.Title }}</span>
-			</a>
+			<a href="{{ relURL "/" }}" class="pure-menu-heading">{{ .Site.Title }}</a>
 			<ul class="pure-menu-list">
 				{{- range .Site.Menus.main -}}
 					<li class="pure-menu-item{{ if or ($.IsMenuCurrent .Menu .) ($.IsDescendant .Page) }} pure-menu-selected{{ end }}">
@@ -18,9 +16,7 @@
 <div class="mobile-nav">
 	<nav class="nav-bar">
 		<div class="pure-menu">
-			<a href="{{ relURL "/" }}" class="pure-menu-heading">
-				<span class="nav-bar-brand">{{ .Site.Title }}</span>
-			</a>
+			<a href="{{ relURL "/" }}" class="pure-menu-heading">{{ .Site.Title }}</a>
 			<ul class="pure-menu-list">
 				{{- range .Site.Menus.main -}}
 					<li class="pure-menu-item{{ if or ($.IsMenuCurrent .Menu .) ($.IsDescendant .Page) }} pure-menu-selected{{ end }}">
