@@ -13,8 +13,10 @@ body {
 	background-color: #000000;
 }
 .nav-bar a {
-	text-decoration: none;
 	color: #ffffff;
+}
+.nav-bar a:hover, .nav-bar a:focus {
+	text-decoration: none;
 }
 .nav-bar-brand {
 	text-transform: none;
