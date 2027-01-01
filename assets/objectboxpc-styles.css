@@ -158,12 +158,11 @@ blockquote {
 }
 
 @media print {
-	.nav-bar {
-		position: static;
+	.nav-bar, .pure-menu-heading {
 		padding: 0;
 	}
-	.pure-menu-heading {
-		padding: 0;
+	.desktop-nav .nav-bar {
+		position: static;
 	}
 	main {
 		font-size: 1em;
