@@ -1,5 +1,4 @@
 <h2 class="page-item-heading"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
-{{- partial "main/page-metadata.html" . -}}
 {{- with .Params.image -}}
 	{{- $image := $.Resources.Get .filename -}}
 	<div class="page-item-image">
@@ -9,3 +8,4 @@
 <div class="page-item-content">
 	{{- .Summary -}}
 </div>
+{{- partial "main/page-metadata.html" . -}}
