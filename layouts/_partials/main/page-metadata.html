@@ -9,7 +9,7 @@
 	{{- end -}}
 	{{- $categoriesTaxonomy := print $taxonomyPrefix "categories" -}}
 	{{- with .GetTerms $categoriesTaxonomy -}}
-	<div class="page-metadata-item page-metadata-extra">
+	<div class="page-metadata-item no-print">
 		<span class="fa-solid fa-fw fa-folder" aria-hidden="true"></span><span class="sr-only">Categories:</span>
 		<ul class="page-metadata-terms">
 		{{- range . }}
@@ -20,7 +20,7 @@
 	{{- end -}}
 	{{- $tagsTaxonomy := print $taxonomyPrefix "tags" -}}
 	{{- with .GetTerms $tagsTaxonomy -}}
-	<div class="page-metadata-item page-metadata-extra">
+	<div class="page-metadata-item no-print">
 		<span class="fa-solid fa-fw fa-tag" aria-hidden="true"></span><span class="sr-only">Tags:</span>
 		<ul class="page-metadata-terms">
 		{{- range . }}

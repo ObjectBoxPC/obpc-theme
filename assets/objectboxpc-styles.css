@@ -165,15 +165,12 @@ blockquote {
 	.pure-menu-heading {
 		padding: 0;
 	}
-	.pure-menu-link {
-		display: none;
-	}
 	main {
 		margin: 0;
 		padding: 0;
 		max-width: 100%;
 	}
-	.page-metadata-extra {
+	.no-print {
 		display: none;
 	}
 }
