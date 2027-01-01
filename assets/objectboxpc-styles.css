@@ -166,6 +166,7 @@ blockquote {
 		padding: 0;
 	}
 	main {
+		font-size: 1em;
 		margin: 0;
 		padding: 0;
 		max-width: 100%;
