@@ -112,6 +112,7 @@ blockquote {
 }
 .page-metadata {
 	font-size: 0.8em;
+	margin: 0 -0.5em;
 }
 .page-metadata, .page-metadata a {
 	color: #666666;
