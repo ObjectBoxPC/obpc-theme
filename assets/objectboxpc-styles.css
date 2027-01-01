@@ -171,6 +171,15 @@ blockquote {
 		padding: 0;
 		max-width: 100%;
 	}
+	.featured-image {
+		height: 12em;
+		margin: 1em auto;
+		text-align: center;
+	}
+	.featured-image img {
+		display: inline-block;
+		height: 100%;
+	}
 	.no-print {
 		display: none;
 	}
