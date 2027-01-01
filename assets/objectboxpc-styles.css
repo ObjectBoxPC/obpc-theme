@@ -114,7 +114,7 @@ blockquote {
 	font-size: 0.8em;
 	margin: 0 -0.5em;
 }
-.page-metadata, .page-metadata a {
+.page-metadata {
 	color: #666666;
 }
 .page-metadata-item {
@@ -129,9 +129,14 @@ blockquote {
 }
 .page-metadata-terms li {
 	display: inline-block;
-	padding: 0.2em;
-	margin: 0.2em;
-	background-color: #eeeeee;
+}
+.page-metadata a {
+	color: #666666;
+	padding: 0.3em 0.5em;
+	margin: 0.3em;
+}
+.page-metadata a:hover, .page-metadata a:focus {
+	text-decoration: none;
 }
 
 .featured-image {

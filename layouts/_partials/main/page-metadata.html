@@ -13,7 +13,7 @@
 		<span class="fa-solid fa-fw fa-folder" aria-hidden="true"></span><span class="sr-only">Categories:</span>
 		<ul class="page-metadata-terms">
 		{{- range . }}
-			<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+			<li><a href="{{ .RelPermalink }}" class="pure-button">{{ .Title }}</a></li>
 		{{- end -}}
 		</ul>
 	</div>
@@ -24,7 +24,7 @@
 		<span class="fa-solid fa-fw fa-tag" aria-hidden="true"></span><span class="sr-only">Tags:</span>
 		<ul class="page-metadata-terms">
 		{{- range . }}
-			<li><a href="{{ .RelPermalink }}">{{ .Title }}</a>
+			<li><a href="{{ .RelPermalink }}" class="pure-button">{{ .Title }}</a>
 		{{- end -}}
 		</ul>
 	</div>
