@@ -11,18 +11,22 @@
 	{{- with .GetTerms $categoriesTaxonomy -}}
 	<div class="page-metadata-item page-metadata-extra">
 		<span class="fa-solid fa-fw fa-folder" aria-hidden="true"></span><span class="sr-only">Categories:</span>
+		<ul class="page-metadata-terms">
 		{{- range . }}
-			<a class="page-metadata-term" href="{{ .RelPermalink }}">{{ .Title }}</a>
+			<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
 		{{- end -}}
+		</ul>
 	</div>
 	{{- end -}}
 	{{- $tagsTaxonomy := print $taxonomyPrefix "tags" -}}
 	{{- with .GetTerms $tagsTaxonomy -}}
 	<div class="page-metadata-item page-metadata-extra">
 		<span class="fa-solid fa-fw fa-tag" aria-hidden="true"></span><span class="sr-only">Tags:</span>
+		<ul class="page-metadata-terms">
 		{{- range . }}
-			<a class="page-metadata-term" href="{{ .RelPermalink }}">{{ .Title }}</a>
+			<li><a href="{{ .RelPermalink }}">{{ .Title }}</a>
 		{{- end -}}
+		</ul>
 	</div>
 	{{- end -}}
 </div>

@@ -121,10 +121,16 @@ blockquote {
 	display: inline-block;
 	margin: 0 0.5em;
 }
-.page-metadata-term {
+.page-metadata-terms {
+	display: inline-block;
+	list-style-type: none;
+	margin: 0;
+	padding: 0;
+}
+.page-metadata-terms li {
 	display: inline-block;
 	padding: 0.2em;
-	margin: 0.1em;
+	margin: 0.2em;
 	background-color: #eeeeee;
 }
 
