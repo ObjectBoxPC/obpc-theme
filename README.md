@@ -21,6 +21,10 @@ This theme uses NPM to install Pure.css. If you don't have NPM and are willing t
 1. [Download Pure.css](https://github.com/pure-css/pure/releases/tag/v3.1.0)
 2. Unpack the contents of `pure/[version]` in the archive to `assets/purecss/build` in your Hugo project (make sure the CSS files are directly under `build`)
 
+## Usage
+
+The included archetypes demonstrate the functionality available for individual pages.
+
 ## Customization
 
 There are a few methods for customization.
